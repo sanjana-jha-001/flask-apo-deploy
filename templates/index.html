@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>price predictor model</title>
+</head>
+<body>
+
+  
+<form method="POST" action="/">
+
+   <h1>Welcome to price predictor model</h1>
+   <label for="commodity">Commodity:</label>
+    <select name="commodity" id="commodity" required>
+      <option value="">Select...</option>
+      <option value="Mustard">Mustard</option>
+      <option value="Wheat">Wheat</option>
+      <option value="Rice">Rice</option>
+    </select><br /><br />
+
+
+     <label for="variety">Variety:</label>
+    <select name="variety" id="variety" required>
+      <option value="">Select...</option>
+      <option value="Sarson(Black)">Sarson(Black)</option>
+      <option value="Dara">Dara</option>
+      <option value="Fine(Basmati)">Fine(Basmati)</option>
+      <option value="Common">Common</option>
+    </select><br/><br/>   
+
+ <label for="grade">Grade:</label>
+    <select name="grade" id="grade" required>
+      <option value="">Select...</option>
+      <option value="FAQ">FAQ</option>
+      <option value="Non-FAQ">Non-FAQ</option>
+    </select><br/><br/>
+
+
+ <label for="day">Day:</label>
+    <input type="number" id="day" name="day" min="1" max="31" required><br /><br /> 
+
+     <label for="month">Month:</label>
+    <input type="number" id="month" name="month" min="1" max="12" required><br /><br />
+
+
+     <label for="year">Year:</label>
+    <input type="number" id="year" name="year" min="2017" max="2035" required><br /><br />
+
+    <input type="submit" value="predict">
+  </form>
+  {% if message %}
+   <h3>{{ message | safe }}</h3>
+{% endif %}
+
+   
+  <footer></footer>
+</body>
+</html>
